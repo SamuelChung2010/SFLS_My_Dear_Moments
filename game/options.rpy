@@ -164,9 +164,16 @@ init python:
 
     ## 将文件列为 None 来使其从构建的发行版中排除。
 
-    # Website source and its tooling are deployed separately from the game.
+    # Exclude release output and development-only files from the game.
+    build.classify('web-build/', None)
     build.classify('website/**', None)
     build.classify('tools/**', None)
+    build.classify('docs/', None)
+    build.classify('PNG/', None)
+    build.classify('story/', None)
+    build.classify('tests/', None)
+    build.classify('AGENTS.md', None)
+    build.classify('README.md', None)
 
     build.classify('**~', None)
     build.classify('**.bak', None)
