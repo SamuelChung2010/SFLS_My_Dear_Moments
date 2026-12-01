@@ -9,13 +9,13 @@ label chapter1_3_2:
     p "下次换个窗口试试吧。"
     a "行，总得找个能吃饱的。"
     scene chapter1 bathroom with fade
-    "回到寝室，我先去洗了把脸。镜子里的自己看着还有点没睡醒，下巴上又冒了颗痘。"
+    "回到宿舍楼，我先去洗手间洗了把脸。镜子里的自己看着还有点没睡醒，下巴上又冒了颗痘。"
     "还好，下午上课前能躺一会儿。"
     roommate_e "……等一下，我没带纸！"
     roommate_e "有人吗？李哥？"
     "隔间上方伸出一只手。我还没来得及走，他就听见了水声。"
     roommate_e "刚回来的是你吧？帮我拿点纸呗，在我桌上。必有重谢！"
-    "纸就在寝室里，倒是不远。只是这味道……我默默往门口退了一步。"
+    "得回寝室拿一趟。闻着这味道，我默默往门口退了一步。"
     menu:
         "帮，给王力豪拿纸":
             $ helped_e = True
@@ -42,11 +42,10 @@ label chapter1_3_2:
             $ helped_e = False
             $ paper_reward_received = False
             scene chapter1 paper_ignored with dissolve
-            "我在门口犹豫了一下，还是没出声，轻手轻脚地回了寝室。"
+            "我在门口犹豫了一下，还是没出声，轻手轻脚地往外走。"
             roommate_e "诶，别走啊！我听见脚步声了！"
-            "李哥在床边应了一声，起身去找纸。我低头翻了翻桌上的东西，没再接话。"
             scene chapter1 dorm_f_think with dissolve
-            "过了一会儿，洗手间那边安静下来。我想起晾在阳台上的毛巾，便出去收。"
+            "回到宿舍，李哥正准备出门，我跟他打了招呼，就去阳台洗衣服了。"
             "手刚碰到毛巾，身后就传来玻璃门合上的声音。我回头推了推，没推动。"
             scene chapter1 balcony_locked with dissolve
             "王力豪站在门另一边，手还搭在门锁上。"

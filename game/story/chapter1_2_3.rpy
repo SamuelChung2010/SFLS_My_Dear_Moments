@@ -10,12 +10,12 @@ label chapter1_2_3:
     scene chapter1 field with dissolve
     "旁边的足球场上，几名学生正在踢球。我并没有太在意，只是沿着跑道慢慢向前走。"
     "这时，足球场上传来一阵喊声。"
-    teammate "这边！传过来！"
+    teammate "这边！这边！别自己浪射啊！"
     "我下意识朝足球场看了一眼。"
     "一个男生接到了球。从他的动作来看，似乎准备射门。"
     "姿势看起来倒还挺像那么回事。"
     "他起脚。"
-    "足球划过一个十分微妙的弧线，并没有飞向球门，而是直奔跑道而来。"
+    "他踢呲了，足球没往球门飞，直奔我的方向而来。"
     p "……？"
     "下一秒——"
     scene chapter1 ball
@@ -29,7 +29,7 @@ label chapter1_2_3:
     g "卧槽！同学！你没事吧？！"
     scene chapter1 g_hand with dissolve
     "他跑到我旁边，伸手扶住了我。"
-    g "对不起啊，今天锁头忘关了。"
+    g "对不起啊同学，今天锁头忘关了。"
     p "……"
     p "锁头？"
     g "……"
@@ -45,9 +45,9 @@ label chapter1_2_3:
     "他松了一口气。"
     g "那就好。"
     "短暂沉默。"
-    g "我刚才其实是想射门来着。"
+    g "我刚才其实是想打贴地斩来着。"
     p "……"
-    p "所以为什么球会飞到跑道上？"
+    p "所以为什么球会飞到我头上？"
     scene chapter1 g_think with dissolve
     "他低头思考了几秒。"
     g "这个问题……"
@@ -55,10 +55,8 @@ label chapter1_2_3:
     "远处传来队友的声音。"
     teammate "你那脚射门也太离谱了吧！"
     "他立刻转过头。"
-    g "你闭嘴！"
-    g "至少起脚的姿势挺标准的！"
+    g "你闭嘴！过程有一点小偏差而已！"
     teammate "你都踢出场了！"
-    g "过程有一点小偏差而已！"
     scene chapter1 g_talk with dissolve
     "他再次转过身，像是什么都没有发生一样。"
     scene chapter1 g_sorry with dissolve
@@ -73,14 +71,7 @@ label chapter1_2_3:
     "他看了我一眼。"
     g "你哪个书院的？"
     p "文理书院。"
-    "他突然站直，神情严肃。"
-    g "久仰。"
-    p "？"
-    "几秒后。"
-    g "虽然其实也没有很久。"
-    p "……"
     scene chapter1 g_talk with dissolve
-    p "说了半天，还不知道你叫什么呢。"
     g "哦对，忘了自我介绍。"
     g "我叫何云泽，英文名 Alexios。"
     p "Alexios？这不是《刺客信条：奥德赛》里的那个吗？"
@@ -94,7 +85,7 @@ label chapter1_2_3:
     "笑过之后，我也报了自己的名字。"
     "Alexios用脚踩住足球。"
     g "要不要来踢两脚？"
-    g "我保证这次不开锁。"
+    g "我保证这次关友伤。"
     menu:
         "算了，我还是散步吧":
             $ football_choice = "walk"
@@ -145,14 +136,13 @@ label chapter1_2_3:
             g "……不对。"
             scene chapter1 g_sorry with dissolve
             "Alexios突然认真起来。"
-            g "是我脚的问题。"
+            g "是我踢呲了，怪不到草皮和球鞋上。"
             g "真抱歉，我再找找感觉。"
             "几秒后。"
-            g "这次我不开锁。"
-            teammate "你先把锁装上！"
+            teammate "你还是老老实实给队友传球吧！"
             "……"
             $ g_affection += 1
     scene chapter1 field_overview with fade
-    "晚自习前，我沿着跑道慢慢往回走。今天倒是又认识了一个人。"
+    "我沿着跑道慢慢往回走。国院的同学……也不知道他们的校园生活跟我们是不是很不一样呢？不过现在是时候去准备上晚自习了。"
 
     return

@@ -26,10 +26,8 @@ label chapter1_1_2:
         roommate_e "从门口贴的名单来看，我们寝应该就三个人了。三缺一，这真是 abnormal，不常见。"
         p "四人寝住三个人，不挺好吗？"
         roommate_e "Exactly！人均居住面积直接提升，这就是生活品质。"
-        roommate_f "那空出来的床可以放我的画板和模型。"
+        roommate_f "那空出来的床可以放我的宝可梦卡牌。"
         roommate_e "你就惦记你那些宝贝。"
-        roommate_f "是作品。"
-        roommate_e "行行行，作品。"
         roommate_e "对了，倒霉熊不是给了你瓶“补水啦”吗？听说有概率再来一瓶，快开开看。"
         p "你们比我还急。"
         "王力豪凑了过来，李哥也默默靠近半步。我拧开瓶盖，看了一眼。"
@@ -38,29 +36,29 @@ label chapter1_1_2:
         roommate_f "中奖率本来就不高。"
         roommate_e "没事，运气得留给更重要的事。走了走了！"
     scene chapter1 class_courts with dissolve
-    "路边的球场很显眼，我默默记了一下这个位置。"
+    "男生宿舍楼下就有篮球场。"
     scene chapter1 class_field_view with dissolve
-    "从连廊望过去，操场和跑道就在不远处。"
+    "从深外大道望过去，操场和跑道就在底下。"
     scene chapter1 class_building with dissolve
-    "那天下午，我们按时参加了集合。把接下来的安排记好后，我回宿舍收拾完剩下的行李。"
+    "那天下午，我们按时参加了集合。"
     scene black with fade
     "第二天早晨。"
     scene chapter1 b_enter with fade
     "来到教室后，我按照讲台上的座位表找到了自己的位置。"
-    "靠窗第二排……应该就是这里。"
+    "……应该就是这里。"
     "我把书包暂时放在旁边的空座位上。过了一会儿，一个男生走了过来。"
     b "不好意思，这里是我的位置。"
     scene chapter1 b_enter_near with dissolve
     p "哦，你就是我同桌吧？"
+    b "嗯，我叫齐文昌。"
     "我也报了自己的名字。"
-    b "我叫齐文昌。"
     p "以后请多指教。"
     b "嗯，请多关照。"
     scene chapter1 b_seated with dissolve
     "我把书包拿回自己这边。齐文昌坐下来，安静地整理着书包。"
     p "你也来得挺早啊。"
     b "嗯。"
-    p "你之前也是深外初中部的吗？"
+    p "你之前是深外初中部的吗？"
     b "不是，从别的学校考进来的。"
     p "这样啊，感觉学校还挺大的。"
     scene chapter1 b_side with dissolve

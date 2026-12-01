@@ -7,7 +7,7 @@ label chapter1_2_2:
     "话说我是不是走慢了，怎么一抬头教室人少一半。"
     "这学校不愧是国际生态学校，这灯下全是飞虫。"
     "开学第一天，就这么过了。"
-    "早上还担心同学关系，结果同桌齐文昌只是话少，并不是不好相处。中午食堂的人倒是真的多，放学后又被小邓拉着逛了一趟校园。"
+    "早上还担心同学关系，结果同桌只是话少，看着并不是不好相处。中午食堂的人倒是真的多，放学后又被小邓拉着去探险了。早点回去休息吧。"
     "不知道王力豪和李哥在干什么，他们应该先回宿舍了？"
     "想到这里，脚步不自觉快了一些。"
     play music "audio/bgm/happy background music by Wu.ogg" fadeout 1.0 fadein 1.5 volume 0.6
@@ -53,7 +53,7 @@ label chapter1_2_2:
             p "我站李哥这边。你说要提升生活水平，先把值日做好咋样？顺便把阳台那几双袜子从“生态系统”里移除。"
             roommate_f "终于来个正常人了。"
             scene chapter1 night_e with dissolve
-            roommate_e "喂！你怎么刚来第一天就帮他说话？！那不是袜子，那是青春挥洒过的痕迹！"
+            roommate_e "喂！你怎么这么快就帮他说话了？！那不是袜子，那是青春挥洒过的痕迹！"
             scene chapter1 night_f_think with dissolve
             roommate_f "那你把你的青春挪回盆里泡着，别晾在阳台扶手底下发芽。"
             scene chapter1 night_e_point with dissolve
@@ -65,7 +65,7 @@ label chapter1_2_2:
             roommate_f "听起来像我一个人干所有活，他负责在旁边鼓掌。"
             scene chapter1 night_e with dissolve
             roommate_e "诶，话不能这么说，鼓掌也是很消耗情绪价值的。我看这个分工就很科学！"
-            p "那作为精神文明总设计师，你总得先表示点什么吧？"
+            p "那作为「精神文明总设计师」，你总得先表示点什么吧？"
             scene chapter1 night_e_point with dissolve
             roommate_e "为了庆祝咱们寝室正式确立领导班子，今晚我请大家喝“补水啦”！"
     "！？"
@@ -120,7 +120,7 @@ label chapter1_2_2:
             p "既然都要抓紧时间，不如把发的新书拿出来，摸黑预习一下明天的数学？"
             "寝室陷入了长达三秒的死寂。"
             scene chapter1 night_e with dissolve
-            roommate_e "……兄弟，你比我还狠。"
+            roommate_e "……不是，哥们，才开学第一天就要开始卷了吗？"
             scene chapter1 night_f_think with dissolve
             roommate_f "……我也支持现在立刻睡觉。"
             scene black with fade

@@ -52,7 +52,7 @@ label chapter1_1_1:
             a "行，那我先跟他们走。班里见。"
             "倒霉熊回隔壁拿了东西，和他的舍友先下了楼。"
             scene chapter1 dorm_e_folded with dissolve
-            "我把床铺好，把暂时用不到的东西塞回箱子里。王力豪和李哥也准备出门了。"
+            "我把床铺好。王力豪和李哥也准备出门了。"
             roommate_e "好了？那一块走吧。"
             p "好。"
             scene chapter1 class_route with fade
@@ -74,7 +74,7 @@ label chapter1_1_1:
             scene chapter1 dorm_f_pondering with dissolve
             roommate_f "走的时候带上钥匙，别落屋里。"
             p "好，谢了。"
-            "铺好床，我把钥匙装进口袋，去隔壁敲了敲门。"
+            "铺好床，我把钥匙装进口袋，拿上水，去隔壁敲了敲门。"
             scene chapter1 a_talk with dissolve
             a "好了？走吧。"
             scene chapter1 class_route with fade
